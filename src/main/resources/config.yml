@@ -1,0 +1,26 @@
+# how many chunks around you get converted (5 = 10x10 = 100 chunks)
+chunk-range: 5
+min-y: -64
+max-y: 64
+
+# false = sand and wheat work in every world, true = only in the sim world
+only-in-sim-world: false
+
+# how long the sand pop-in animation takes (0 = instant, 20 ticks = 1 second)
+sand-animation-ticks: 8
+
+# how long wheat takes to grow back (20 ticks = 1 second)
+wheat-regrow-ticks: 20
+
+freeshovel-cooldown-seconds: 30
+
+joe:
+  # shows the villager head in Joe's chat line (needs a server that supports it)
+  use-head: true
+
+# where the hologram spawns in the sim world (or use /simworld hologram)
+hologram:
+  x: 6.5
+  y: -58.0
+  z: -5.5
+  yaw: 45.0

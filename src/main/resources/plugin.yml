@@ -1,0 +1,43 @@
+name: SandFarmSim
+version: 1.0.0
+main: dev.sandfarm.SandFarmPlugin
+api-version: '1.21'
+description: Sand mining and wheat farming sims with upgradeable tools, Farmer Joe and warps.
+
+commands:
+  sandsim:
+    description: Convert the area to Sand Sim, or get the shovel
+  farmsim:
+    description: Convert the area to Farm Sim, or get the hoe
+  simworld:
+    description: Set the current world as the sim world
+  setsand:
+    description: Set the item /sand gives
+  sand:
+    description: Get the sand item
+  freeshovel:
+    description: Get a free shovel
+  joe:
+    description: Get the Farmer Joe hoe
+  createwarp:
+    description: Create a warp at your location
+  delwarp:
+    description: Delete a warp
+  warps:
+    description: List all warps
+  upgradeitem:
+    description: Upgrade the shovel or hoe a player is holding
+
+permissions:
+  sandfarm.admin:
+    description: Convert areas and set the sim world
+    default: op
+  sand.set:
+    description: Use /setsand
+    default: op
+  farmerjoe.set:
+    description: Use /joe setitem
+    default: op
+  warps.create:
+    description: Use /createwarp and /delwarp
+    default: op
