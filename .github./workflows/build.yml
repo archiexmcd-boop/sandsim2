@@ -26,6 +26,6 @@ jobs:
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
-          name: SandSim
+          name: SandFarmSim
           path: target/SandFarmSim.jar
           if-no-files-found: error
